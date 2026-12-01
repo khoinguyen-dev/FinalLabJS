@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vietnamese Food Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body onload="addTabindex()">
+  <header class="header">
+    <div class="brand">VIETNAM <span>FOOD</span></div>
+    <h1>A Taste of Vietnam</h1>
+    <p>Six iconic dishes. One delicious journey.</p>
+  </header>
+
+  <main class="container">
+    <section id="image" class="hero" aria-live="polite">
+      <div class="hero-content">
+        <p class="eyebrow">FOOD EXPLORER</p>
+        <h2>Explore Vietnamese cuisine</h2>
+        <p>Hover over or focus on a dish below to discover it.</p>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="Vietnamese food photo gallery">
+      <figure class="food-card">
+        <img src="https://th.bing.com/th/id/OIP.wHGaYNvwHKBdsSpEwvHixgHaE8?w=242&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="A bowl of Vietnamese pho with noodles, herbs and beef" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>01</span> Phở</figcaption>
+      </figure>
+      <figure class="food-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.Ott7cp4EJIgLSx4pgBYEkAHaFC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Vietnamese banh mi sandwich with fresh vegetables" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>02</span> Bánh mì</figcaption>
+      </figure>
+      <figure class="food-card">
+        <img src="https://vietnamnomad.com/wp-content/uploads/2022/09/Goi-Cuon-A-Guide-to-Vietnamese-Spring-Rolls-Vietnamnomad.jpg" alt="Vietnamese fresh spring rolls wrapped with vegetables" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>03</span> Gỏi cuốn</figcaption>
+      </figure>
+      <figure class="food-card">
+        <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/163056/Originals/com-tam-2.jpg" alt="Vietnamese rice served with grilled pork and accompaniments" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>04</span> Cơm tấm</figcaption>
+      </figure>
+      <figure class="food-card">
+        <img src="https://i.pinimg.com/originals/45/43/60/4543600e5521f8a2a5495edfabefd796.png" alt="Golden fried Vietnamese spring rolls served on a plate" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>05</span> Chả giò</figcaption>
+      </figure>
+      <figure class="food-card">
+        <img src="https://marcwiner.com/wp-content/uploads/2024/05/Bun-Cha-en-tete.webp" alt="Vietnamese noodle dish garnished with fresh herbs" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption><span>06</span> Bún chả</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer><span>MADE WITH LOVE</span> · Hover or use Tab to explore</footer>
+  <script src="gallery.js"></script>
+</body>
+</html>
